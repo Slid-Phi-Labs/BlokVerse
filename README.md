@@ -1,5 +1,9 @@
 # BlokVerse
 
+> **Status (2026-12-07): parked experiment, not an active Slid Phi Labs product.**
+> Kept for reference; no release is scheduled and no prizes are live. The lab
+> leads are ArN and CuNi (https://slidphilabs.com).
+
 Play on-chain: the BLoK game universe of Slid Phi Labs. Puzzles,
 tokens, and games on Base — every move verifiable, every prize real.
 
