@@ -100,5 +100,13 @@
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.56.1",
     "vite": "8.1.6"
-  }
+  },
+  "license": "(AGPL-3.0-or-later OR LicenseRef-SlidPhiLabs-Commercial)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Slid-Phi-Labs/BlokVerse.git",
+    "directory": "blokz"
+  },
+  "homepage": "https://www.slidphilabs.com",
+  "version": "0.1.0"
 }
