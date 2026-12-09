@@ -5,7 +5,7 @@
 > leads are ArN and CuNi (https://slidphilabs.com).
 
 Play on-chain: the BLoK game universe of Slid Phi Labs. Puzzles,
-tokens, and games on Base — every move verifiable, every prize real.
+tokens, and games on Base — every move verifiable.
 
 | Part | Path | What it is |
 |---|---|---|
